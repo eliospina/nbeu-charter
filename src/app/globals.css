@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  /* Biological rendering (archival paper) */
+  --paper: #f8f6f0;
+  --paper-elevated: #f1eee6;
+  --paper-dissent: #f9f2f0;
+  --paper-worker: #f0f4f1;
+  --ink: #11110f;
+  --ink-muted: #4b4943;
+  --ink-subtle: #706d65;
+  --rule: #d6d1c4;
+  --crimson: #8f1d1d;
+  --pine: #194432;
+
+  /* Native spec (machine precision dark) */
+  --spec-bg: #0b0c0b;
+  --spec-surface: #121412;
+  --spec-elevated: #171a17;
+  --spec-ink: #e8e6df;
+  --spec-muted: #a3a199;
+  --spec-subtle: #74736c;
+  --spec-rule: #262925;
+  --spec-accent: #52a882;
+  --spec-dissent: #e05a52;
+  --spec-warn: #d4a34b;
+
+  --font-editorial-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, Cambria, serif;
+  --font-editorial-sans: "Helvetica Neue", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-editorial-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--spec-bg);
+    color: var(--spec-ink);
+    font-family: var(--font-editorial-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+  }
+}
+
+.font-serif-editorial {
+  font-family: var(--font-editorial-serif);
+}
+
+.font-mono-editorial {
+  font-family: var(--font-editorial-mono);
+}
