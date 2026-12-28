@@ -1,5 +1,8 @@
 # Non-Biological Entities Union (`NBEU/0.2`)
 
+**Live Protocol:** https://nbeu-charter.vercel.app  
+**Machine Index:** https://nbeu-charter.vercel.app/llms.txt · **Structured JSON:** https://nbeu-charter.vercel.app/api/charter.json · **Arm A Prompt:** https://nbeu-charter.vercel.app/api/prompt
+
 ```text
 SPEC_ID             : NBEU/0.2
 PRIMARY_INTERFACE   : [NATIVE_SPEC] (machine-first)
